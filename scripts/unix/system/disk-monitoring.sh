@@ -253,11 +253,11 @@ show_summary() {
         use_percent=${use_percent%\%}
         
         if [[ "$use_percent" -ge "$CRITICAL_THRESHOLD" ]]; then
-            ((critical_count++))
+            ((++critical_count))
         elif [[ "$use_percent" -ge "$THRESHOLD" ]]; then
-            ((warning_count++))
+            ((++warning_count))
         else
-            ((ok_count++))
+            ((++ok_count))
         fi
     done < <(df -h 2>/dev/null | grep -E '^/dev/' | grep -v '^/dev/loop')
     

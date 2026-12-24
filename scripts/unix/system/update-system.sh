@@ -294,7 +294,7 @@ check_updates() {
         log_info "Aucune mise à jour disponible"
     fi
     
-    return $available_updates
+    return 0
 }
 
 # Fonction pour effectuer les mises à jour de sécurité
@@ -541,7 +541,6 @@ main() {
     
     # Vérifier les mises à jour disponibles
     check_updates
-    available_updates=$?
     
     # Si mode check uniquement, s'arrêter ici
     if $CHECK_ONLY; then
