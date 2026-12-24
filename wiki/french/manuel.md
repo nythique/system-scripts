@@ -1,6 +1,6 @@
 
 # System-Scripts
-> 🇫🇷 **Version française** | [🇺🇸 English version](README_EN.md)
+> 🇫🇷 **Version française** | [🇺🇸 English version](../english/manual.md)
 
 Une collection complète de scripts d'automatisation système pour Unix, Windows et plateformes croisées.
 

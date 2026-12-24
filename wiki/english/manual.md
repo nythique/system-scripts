@@ -5,7 +5,7 @@ A comprehensive collection of system automation scripts for Unix, Windows, and c
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform](https://img.shields.io/badge/Platform-Unix%20%7C%20Windows%20%7C%20Cross--platform-blue.svg)](https://github.com/nythique/system-scripts)
 
-> 🇺🇸 **English version** | [🇫🇷 Version française](README.md)
+> 🇺🇸 **English version** | [🇫🇷 Version française](../french/manuel.md)
 
 ## 📋 Table of Contents
 
